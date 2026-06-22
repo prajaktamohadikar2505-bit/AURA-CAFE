@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience the finest craft coffee and gourmet snacks in a cozy atmosphere. Visit us today for freshly brewed happiness.">
+    <title>Aura Café | Freshly Brewed Happiness</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Aura <span>Café</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">Aura Café</h1>
+            <p class="tagline">Freshly Brewed Happiness</p>
+            <div class="hero-btns">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#contact" class="btn btn-secondary">Order Now</a>
+            </div>
+        </div>
+        <div class="scroll-down"></div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=800" alt="Cafe Interior">
+                </div>
+                <div class="about-text">
+                    <h2>Our Story</h2>
+                    <p>Started with a passion for the perfect roast, Aura Café is more than just a coffee shop. It's a sanctuary for dreamers, a corner for creators, and a home for coffee lovers. We source 100% Arabica beans to ensure every sip is an experience.</p>
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> Ethically Sourced Beans</li>
+                        <li><i class="fas fa-check"></i> Cozy, Instagrammable Ambiance</li>
+                        <li><i class="fas fa-check"></i> Artisan Pastries Baked Daily</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Explore Our Menu</h2>
+            
+            <div class="menu-tabs">
+    <button class="tab-btn active" data-target="coffee">Coffee</button>
+    <button class="tab-btn" data-target="snacks">Snacks</button>
+    <button class="tab-btn" data-target="desserts">Desserts</button>
+</div>
+
+            <div class="menu-grid active" id="coffee">
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1506459225024-1428097a7e18?auto=format&fit=crop&q=80&w=400" alt="Latte">
+                    <div class="item-info">
+                        <h3>Caramel Latte <span>$5.50</span></h3>
+                        <p>Rich espresso blended with steamed milk and buttery caramel syrup.</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1534706936160-d5ee67737249?auto=format&fit=crop&q=80&w=400" alt="Cappuccino">
+                    <div class="item-info">
+                        <h3>Classic Cappuccino <span>$4.50</span></h3>
+                        <p>Perfectly balanced espresso, steamed milk, and a deep layer of foam.</p>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <div class="menu-grid" id="snacks" style="display: none;">
+    <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&q=80&w=400" alt="Gourmet Sandwich">
+        <div class="item-info">
+            <h3>Pesto Chicken Panini <span>$9.50</span></h3>
+            <p>Grilled sourdough with succulent chicken, fresh pesto, and melted mozzarella.</p>
+        </div>
+    </div>
+    <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1473093226795-af9932fe5856?auto=format&fit=crop&q=80&w=400" alt="Creamy Pasta">
+        <div class="item-info">
+            <h3>Truffle Mushroom Pasta <span>$12.00</span></h3>
+            <p>Al dente penne tossed in a rich, creamy truffle sauce with wild mushrooms.</p>
+        </div>
+    </div>
+</div>
+
+<div class="menu-grid" id="desserts" style="display: none;">
+    <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&q=80&w=400" alt="Tiramisu">
+        <div class="item-info">
+            <h3>Classic Tiramisu <span>$7.50</span></h3>
+            <p>Espresso-soaked ladyfingers layered with rich mascarpone and cocoa dust.</p>
+        </div>
+    </div>
+</div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Visit Us</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Details</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Coffee Street, Bean City</p>
+                    <p><i class="fas fa-phone"></i> +1 234 567 890</p>
+                    <p><i class="fas fa-envelope"></i> hello@auracafe.com</p>
+                    <div class="hours">
+                        <h4>Opening Hours</h4>
+                        <p>Mon - Fri: 8:00 AM - 10:00 PM</p>
+                        <p>Sat - Sun: 9:00 AM - 11:00 PM</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Aura Café. All rights reserved.</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/yournumber" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
